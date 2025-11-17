@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Tests/">
+    <Project Path="ProtectedApi.IntegrationTest/ProtectedApi.IntegrationTest.csproj" Id="92a5f2a2-cb97-4244-8ef9-09fac064fe10" />
+    <Project Path="ProtectedApiAspire.AppHost.IntegrationTest/ProtectedApiAspire.AppHost.IntegrationTest.csproj" Id="2b517be7-7010-4bd6-9d3e-4aae9d304913" />
+  </Folder>
+  <Project Path="ProtectedApiAspire.AppHost/ProtectedApiAspire.AppHost.csproj" />
+  <Project Path="ProtectedApiAspire.ServiceDefaults/ProtectedApiAspire.ServiceDefaults.csproj" />
+  <Project Path="ProtectedApiAspire/ProtectedApiAspire.csproj" />
+</Solution>
